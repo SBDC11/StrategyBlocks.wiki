@@ -1,3 +1,3 @@
 Welcome to the StrategyBlocks wiki.
 
-[[Releases]]
+* **[[Releases]]**
