@@ -3,8 +3,16 @@
 Reverse chronological release history. 
 
 ## Version 3.0.1
-### Sept 02, 2011
-* Major change to the layout of the UI and added a risk module.  Performance improvements.
+### Sept 29, 2011
+* Reorganized the layout so that blocks/map/timeline are all in the same section.
+* New header area and new icons throughout.
+* Risk module allowing the definition of risks and the ability to link them to blocks
+* New user/groups management screen.
+* Timeline changes - all options now appear in the display options button.
+* Blocks buttons simplified. Edit/save/cancel/close/public now all appear on the main button bar. 
+* Removed level colors from the background of the blocks layout
+* New version of the personal timeline on the homepage (removal of 3rd party chart, reducing program size)
+* Much better performance updating blocks in large systems
 
 
 ## Version 2.9.1.1
