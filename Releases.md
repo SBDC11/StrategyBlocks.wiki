@@ -2,6 +2,13 @@
 
 Reverse chronological release history. 
 
+## Version 3.0.2
+### Nov 18, 2011
+* New registration system
+* Bug fixing.
+
+
+
 ## Version 3.0.1
 ### Sept 29, 2011
 * Reorganized the layout so that blocks/map/timeline are all in the same section.
