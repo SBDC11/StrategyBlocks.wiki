@@ -4,7 +4,7 @@ Reverse chronological release history.
 
 ## Version 3.0.3
 ### Nov 29, 2011
-* Added a support page. Select the question-mark (?) on the bottom-right of the toolbar. This now links to our online documenation.
+* Added a support page. Select the question-mark (?) on the bottom-right of the toolbar. This now links to our online [documentation](http://docs.strategyblocks.com).
 * Changes to the new registration. 
 * Fixed some issues with Focus Area admin.
 
