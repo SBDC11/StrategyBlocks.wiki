@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+## Version 3.0.4
+### Dec 13, 2011
+* Added owner/manager slicers to the filters. 
+* Registration enhancements and bug fixes.
+
+
 ## Version 3.0.3
 ### Nov 29, 2011
 * Added a support page. Select the question-mark (?) on the bottom-right of the toolbar. This now links to our online [documentation](http://docs.strategyblocks.com).
