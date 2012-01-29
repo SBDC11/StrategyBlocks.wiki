@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+## Version 3.0.5
+### Jan 30, 2012
+* Added the ability to collapse/expand all items in the timeline.
+* Closed blocks are now filtered by default. 
+
+
 ## Version 3.0.4
 ### Dec 13, 2011
 * Added owner/manager slicers to the filters. 
