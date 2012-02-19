@@ -4,9 +4,13 @@ Reverse chronological release history.
 
 ## Version 3.1.0
 ### Feb 20, 2012
-* Introduced "enabling" or "linked" blocks in which you can have the same block appear multiple times in different parts of the strategy tree. The introduces a number of different complexities, such as how to rollup progress, how groups are handled, delete issues, etc... [Linked Blocks](http://docs.strategyblocks.com/doku.php/userguide/features/blocks/links)
-* Introduced a new block map engine. This new engine is faster and more flexible than the old engine. Features introduced in this new map include: 3 types of nodes (simple, text, block), pinned blocks, and node-specific overrides, and expand/collapse of nodes. The new tree-layout of the map is now organized more hierarchical for readability. 
+* Introduced "enabling" or "linked" blocks in which you can have the same block appear multiple times in different parts of the strategy tree. The introduces a number of different complexities, such as how to rollup progress, how groups are handled, delete issues, etc... [Linked Blocks](http://docs.strategyblocks.com/doku.php/userguide/features/blocks/links).
+* Introduced a new block map engine. This new engine is faster and more flexible than the old engine. Features introduced in this new map include: 3 types of nodes (simple, text, block), pinned blocks, and node-specific overrides, and expand/collapse of nodes. The new tree-layout of the map is now organized more hierarchical for readability. (Expand/Collapse all items will soon be added to the map as well)
 * Capabilities -- A new button next to the company-administration button. On this screen you can now, as an administrator, enable/disable risk, outputs, and values (cashflows) throughout the product to minimize confusion for users in companies where these features are not used. For instance, when risk is disabled, no risk icons or pages will be visible to users.
+* Created a webservices API for creating/updating Outputs (kpis) from external systems (such as ETLs). 
+* Word/PDF/ODT exports have been disabled in this release because they're not used, they're clunky, and linked blocks makes them quite a bit more complicated. Investment into reporting will continue down other avenues. 
+
+
 
 ## Version 3.0.5
 ### Jan 30, 2012
