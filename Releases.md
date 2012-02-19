@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+## Version 3.1.0
+### Feb 20, 2012
+* Introduced "enabling" or "linked" blocks in which you can have the same block appear multiple times in different parts of the strategy tree. The introduces a number of different complexities, such as how to rollup progress, how groups are handled, delete issues, etc... [Linked Blocks](http://docs.strategyblocks.com/doku.php/userguide/features/blocks/links)
+* Introduced a new block map engine. This new engine is faster and more flexible than the old engine. Features introduced in this new map include: 3 types of nodes (simple, text, block), pinned blocks, and node-specific overrides, and expand/collapse of nodes. The new tree-layout of the map is now organized more hierarchical for readability. 
+* Capabilities -- A new button next to the company-administration button. On this screen you can now, as an administrator, enable/disable risk, outputs, and values (cashflows) throughout the product to minimize confusion for users in companies where these features are not used. For instance, when risk is disabled, no risk icons or pages will be visible to users.
+
 ## Version 3.0.5
 ### Jan 30, 2012
 * Added the ability to collapse/expand all items in the timeline.
