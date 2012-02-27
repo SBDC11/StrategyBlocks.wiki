@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+## Version 3.1.1
+### Feb 27, 2012
+* Added expand/collapse all to map. Unified it with the timeline expand/collapse, which now can be bookmarked in the url.
+* Small bugs fixed. 
+
+
 ## Version 3.1.0
 ### Feb 20, 2012
 * Introduced "enabling" or "linked" blocks in which you can have the same block appear multiple times in different parts of the strategy tree. The introduces a number of different complexities, such as how to rollup progress, how groups are handled, delete issues, etc... [Linked Blocks](http://docs.strategyblocks.com/doku.php/userguide/features/blocks/links).
