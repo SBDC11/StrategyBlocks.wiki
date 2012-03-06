@@ -2,6 +2,11 @@
 
 Reverse chronological release history. 
 
+## Version 3.1.2
+### March 07, 2012
+* Added a display option to show level colors on the timeline map. 
+* Bug fixes with axis labels and scrolling. 
+
 ## Version 3.1.1
 ### Feb 27, 2012
 * Added expand/collapse all to map. Unified it with the timeline expand/collapse, which now can be bookmarked in the url.
