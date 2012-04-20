@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+## Version 3.2
+### April 20, 2012
+* Added a new blocks table view. 
+* Added payment.
+* General bug fixes. 
+
 ## Version 3.1.2
 ### March 07, 2012
 * Added a display option to show level colors on the timeline map. 
