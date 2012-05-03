@@ -2,6 +2,11 @@
 
 Reverse chronological release history. 
 
+##Version 3.2.1.4
+### May 3, 2012
+* Upgraded required flash version to 10.1
+
+
 ##Version 3.2.1
 ### April 26, 2012
 * Fixed bugs with the payment system. 
