@@ -2,6 +2,13 @@
 
 Reverse chronological release history. 
 
+
+##Version 3.2.2
+### Sept 7, 2012
+* Bug fixes
+
+
+
 ##Version 3.2.1.4
 ### May 3, 2012
 * Upgraded required flash version to 10.1
