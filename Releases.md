@@ -2,6 +2,15 @@
 
 Reverse chronological release history. 
 
+##Version 3.3
+### Nov 9, 2012
+* Bug fixes
+* Added ability to delete users from a company.
+* Much better server performance.
+* Enhanced library(export/import) to include more block properties. Duration of imported blocks is now applied proportionality within the lifespan of the new parent.
+* The amount of seats available for a trial company will increase to the same amount of seats in a license purchase, if, the amount of seats purchased is more than 5.
+
+
 
 ##Version 3.2.2
 ### Sept 7, 2012
