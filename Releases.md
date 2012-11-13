@@ -3,7 +3,7 @@
 Reverse chronological release history. 
 
 ##Version 3.3
-### Nov 9, 2012
+### Nov 13, 2012
 * Bug fixes
 * Added ability to delete users from a company.
 * Much better server performance.
