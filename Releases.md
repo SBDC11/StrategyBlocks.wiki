@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+##Version 3.3.1
+### December 4, 2012
+* Fixed bugs with the payment system. 
+
+
+
 ##Version 3.3
 ### Nov 13, 2012
 * Bug fixes
