@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+
+##Version 3.3.2
+### December 7, 2012
+* Fixed a bug with the blocks tables
+
+
 ##Version 3.3.1
 ### December 4, 2012
 * Fixed bugs with the payment system. 
