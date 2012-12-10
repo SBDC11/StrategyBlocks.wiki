@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+##Version 3.3.3
+### December 7, 2012
+* Enabled groups in the outputs (KPIs). 
+* Reorganization of the output edit screens. Tolerance is now on the details tab, and blocks/groups have their own "Attach" tab. 
+
+
 
 ##Version 3.3.2
 ### December 7, 2012
