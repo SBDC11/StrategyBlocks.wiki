@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+##Version 3.3.4
+### Dec 17, 2012
+* Bug fixes
+
+
+
 ##Version 3.3.3
 ### December 11, 2012
 * Enabled groups in the outputs (KPIs). 
