@@ -2,6 +2,17 @@
 
 Reverse chronological release history. 
 
+##Version 3.3.6
+### April 17, 2013
+* Added lots of usability enhancements and bug fixing. 
+* Added a "block distance" display option. This limits, in most views, the amount of blocks you can see at one time. That is, it only shows blocks within the specified distance from the currently selected block (e.g., Current Block -> Parent -> GrandParent is 2 steps). This means the timeline / table strategy views now have a selected block listed at the top of the page so you can tell the context of the current data slice. 
+* Added paging to the blocks-to-manage table on the Home page. 
+* Added several time periods to the timeline bubble chart on Home page. 
+* Changed chart colors for Output & Progress charts.
+* Added the ability to change the currently viewed Output chart on a block, when there's more than one. 
+
+
+
 ##Version 3.3.4
 ### Dec 17, 2012
 * Bug fixes
