@@ -2,6 +2,14 @@
 
 Reverse chronological release history. 
 
+##Version 3.4.1
+### July 12, 2013
+* Added ability to log into StrategyBlocks using Google Single Sign-On.
+* Added Google Drive integration to files.
+* Bug fixes
+
+
+
 ##Version 3.3.6
 ### April 17, 2013
 * Added lots of usability enhancements and bug fixing. 
