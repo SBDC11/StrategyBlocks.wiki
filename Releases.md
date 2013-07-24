@@ -6,6 +6,7 @@ Reverse chronological release history.
 ### July 12, 2013
 * Added ability to log into StrategyBlocks using Google Single Sign-On.
 * Added Google Drive integration to files.
+* Added ability to log into StrategyBlocks using SalesForce Single Sign-On.
 * Bug fixes
 
 
