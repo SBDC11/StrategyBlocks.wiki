@@ -2,6 +2,14 @@
 
 Reverse chronological release history. 
 
+
+##Version 3.4.3
+### January 27, 2014
+* Added ability apply groups to risks.
+* Bug fixes
+
+
+
 ##Version 3.4.1
 ### July 12, 2013
 * Added ability to log into StrategyBlocks using Google Single Sign-On.
