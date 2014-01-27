@@ -5,7 +5,7 @@ Reverse chronological release history.
 
 ##Version 3.4.3
 ### January 27, 2014
-* Added ability apply groups to risks.
+* Added ability to apply groups to risks.
 * Bug fixes
 
 
