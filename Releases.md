@@ -3,6 +3,18 @@
 Reverse chronological release history. 
 
 
+##Version 3.9.1
+### May 26, 2015
+* Added a filter option to include the children of tagged blocks. 
+
+
+##Version 3.9
+### May 23, 2015
+* Pre-release version for the HTML5 version. Includes server support for many new features that will be rolled out progressively.   
+* Company registration process has been simplified. 
+* [StrategyBlocks Builder](https://app.strategyblocks.com/html/builder.html) released in conjunction with the new registration process.  
+
+
 ##Version 3.4.3
 ### January 27, 2014
 * Added ability to apply groups to risks.
