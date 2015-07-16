@@ -2,8 +2,14 @@
 
 Reverse chronological release history. 
 
+##Version 3.9.1.1
+### May 26, 2015
+* Added the ability to filter by groups.
+* Added the ability to filter by multiple tags. 
+* Fixed an issue with the progress update popup not rendering properly.  
 
-##Version 3.9.1
+
+##Version 3.9.1.0
 ### May 26, 2015
 * Added a filter option to include the children of tagged blocks. 
 
