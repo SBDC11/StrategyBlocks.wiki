@@ -4,7 +4,7 @@ Reverse chronological release history.
 
 ##Version 4.0
 ### July 15, 2016
-* New HTML5 client released. The StrategyBlocks client can now be used in a browser on your Ipad/Android tablet without having to install an app.
+* New HTML5 client released. The StrategyBlocks new client can now be used in a browser on your Ipad/Android tablet without having to install an app.
 * Added new type of Metric called Cascading Metrics. This type of Metric will allow you to set actuals/target against every block and roll the values up through your Blocks Tree hierarchy.
 * Added the ability to create custom dashboard reports.
 * Added the ability to download an SQLite database of your entire StrategyBlocks company. 
