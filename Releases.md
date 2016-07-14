@@ -2,6 +2,12 @@
 
 Reverse chronological release history. 
 
+##Version 4.0
+### July 15, 2016
+* New HTML5 client released. The StrategyBlocks client can now be used in a browser on your Ipad/Android tablet without having to install an app.
+* Added the ability to create custom dash reports.
+* Added the ability to download an SQLite database of your entire StrategyBlocks company. 
+
 ##Version 3.9.2
 ### May 26, 2015
 * Added the ability to filter by groups.
