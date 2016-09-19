@@ -2,6 +2,10 @@
 
 Reverse chronological release history. 
 
+##Version 4.01
+### September 20, 2016
+* Minor bug fixes.
+
 ##Version 4.0
 ### July 15, 2016
 * New HTML5 client released. The StrategyBlocks new client can now be used in a browser on your Ipad/Android tablet without having to install an app.
