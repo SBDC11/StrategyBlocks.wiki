@@ -1,4 +1,4 @@
 Welcome to the StrategyBlocks wiki.
 
-* **[User Guide](http://docs.strategyblocks.com)**
+* **[User Guide](https://www.strategyblocks.com/strategyblocks-full-manual/)**
 * **[[Releases]]**
