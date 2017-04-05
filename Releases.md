@@ -2,6 +2,19 @@
 
 Reverse chronological release history. 
 
+
+##Version 4.0.2.3
+### April 06, 2017
+There have been a few small versions since the last update, so here's a list of some of the new features:
+* **Blocks Table** now contains columns for metrics. There's a "single metric" column which will either show the default metric for each block in the table, or show the current status of the selected cascading metric for each block in the table. The second column is "all metrics" which shows an embedded table of statuses for all the metrics attached to each block.
+* **Blocks table** also has a new "Indented Title" column that can be used to show relative hierarchical depth for each row. This was added to help mimic the behavior of the block timeline in the version 3. 
+* **Metrics Table** - If you select a cascading metric from the bottom-left dropdown while viewing the metric table, the rows will become blocks and the data will be block-level metric data for the selected cascading metric. 
+* **Private Blocks** - all private blocks are now visible to administrators. 
+* **Blocks Clone** - There's a new page in the Blocks section called "Blocks Clone". This page will allow you to select any block in the company that you can see, and clone it. Every selected block can have some properties edited before clone, including: Title, focus area, owner, start date, end date, number of levels below to clone, and the groups. A cloned block will appear under the same parent as the original block. If you select a block and one of its children to clone, the child will appear on the properties-edit screen. Otherwise children will preserve their existing properties when cloned.  
+ * **Risk Impacts Triggers** - you can now override a risk's status on individual blocks. Risk have manual override buttons for trigger / warning / pause. Now each impact block on a risk also has these buttons individually. 
+
+
+
 ##Version 4.01
 ### September 20, 2016
 * Minor bug fixes.
