@@ -3,7 +3,7 @@
 Reverse chronological release history. 
 
 
-##Version 4.0.2.3
+## Version 4.0.2.3
 ### April 06, 2017
 There have been a few small versions since the last update, so here's a list of some of the new features:
 * **Blocks Table** now contains columns for metrics. There's a "single metric" column which will either show the default metric for each block in the table, or show the current status of the selected cascading metric for each block in the table. The second column is "all metrics" which shows an embedded table of statuses for all the metrics attached to each block.
@@ -15,11 +15,11 @@ There have been a few small versions since the last update, so here's a list of 
 
 
 
-##Version 4.01
+## Version 4.01
 ### September 20, 2016
 * Minor bug fixes.
 
-##Version 4.0
+## Version 4.0
 ### July 15, 2016
 * New HTML5 client released. The StrategyBlocks new client can now be used in a browser on your Ipad/Android tablet without having to install an app.
 * Added new type of Metric called Cascading Metrics. This type of Metric will allow you to set actuals/target against every block and roll the values up through your Blocks Tree hierarchy.
@@ -29,33 +29,33 @@ There have been a few small versions since the last update, so here's a list of 
 * Added comments support for Risks and Metrics.
 
 
-##Version 3.9.2
+## Version 3.9.2
 ### May 26, 2015
 * Added the ability to filter by groups.
 * Added the ability to filter by multiple tags. 
 * Fixed an issue with the progress update popup not rendering properly.  
 
 
-##Version 3.9.1
+## Version 3.9.1
 ### May 26, 2015
 * Added a filter option to include the children of tagged blocks. 
 
 
-##Version 3.9
+## Version 3.9
 ### May 23, 2015
 * Pre-release version for the HTML5 version. Includes server support for many new features that will be rolled out progressively.   
 * Company registration process has been simplified. 
 * [StrategyBlocks Builder](https://app.strategyblocks.com/html/builder.html) released in conjunction with the new registration process.  
 
 
-##Version 3.4.3
+## Version 3.4.3
 ### January 27, 2014
 * Added ability to apply groups to risks.
 * Bug fixes
 
 
 
-##Version 3.4.1
+## Version 3.4.1
 ### July 12, 2013
 * Added ability to log into StrategyBlocks using Google Single Sign-On.
 * Added Google Drive integration to files.
@@ -64,7 +64,7 @@ There have been a few small versions since the last update, so here's a list of 
 
 
 
-##Version 3.3.6
+## Version 3.3.6
 ### April 17, 2013
 * Added lots of usability enhancements and bug fixing. 
 * Added a "block distance" display option. This limits, in most views, the amount of blocks you can see at one time. That is, it only shows blocks within the specified distance from the currently selected block (e.g., Current Block -> Parent -> GrandParent is 2 steps). This means the timeline / table strategy views now have a selected block listed at the top of the page so you can tell the context of the current data slice. 
@@ -75,31 +75,31 @@ There have been a few small versions since the last update, so here's a list of 
 
 
 
-##Version 3.3.4
+## Version 3.3.4
 ### Dec 17, 2012
 * Bug fixes
 
 
 
-##Version 3.3.3
+## Version 3.3.3
 ### December 11, 2012
 * Enabled groups in the outputs (KPIs). 
 * Reorganization of the output edit screens. Tolerance is now on the details tab, and blocks/groups have their own "Attach" tab. 
 
 
 
-##Version 3.3.2
+## Version 3.3.2
 ### December 7, 2012
 * Fixed a bug with the blocks tables
 
 
-##Version 3.3.1
+## Version 3.3.1
 ### December 4, 2012
 * Fixed bugs with the payment system. 
 
 
 
-##Version 3.3
+## Version 3.3
 ### Nov 13, 2012
 * Bug fixes
 * Added ability to delete users from a company.
@@ -109,18 +109,18 @@ There have been a few small versions since the last update, so here's a list of 
 
 
 
-##Version 3.2.2
+## Version 3.2.2
 ### Sept 7, 2012
 * Bug fixes
 
 
 
-##Version 3.2.1.4
+## Version 3.2.1.4
 ### May 3, 2012
 * Upgraded required flash version to 10.1
 
 
-##Version 3.2.1
+## Version 3.2.1
 ### April 26, 2012
 * Fixed bugs with the payment system. 
 
