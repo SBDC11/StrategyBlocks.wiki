@@ -2,7 +2,6 @@
 
 Reverse chronological release history. 
 
-
 ## Version 4.0.2.3
 ### April 06, 2017
 There have been a few small versions since the last update, so here's a list of some of the new features:
@@ -12,7 +11,7 @@ There have been a few small versions since the last update, so here's a list of 
 * **Private Blocks** - all private blocks are now visible to administrators. 
 * **Blocks Clone** - There's a new page in the Blocks section called "Blocks Clone". This page will allow you to select any block in the company that you can see, and clone it. Every selected block can have some properties edited before clone, including: Title, focus area, owner, start date, end date, number of levels below to clone, and the groups. A cloned block will appear under the same parent as the original block. If you select a block and one of its children to clone, the child will appear on the properties-edit screen. Otherwise children will preserve their existing properties when cloned.  
  * **Risk Impacts Triggers** - you can now override a risk's status on individual blocks. Risk have manual override buttons for trigger / warning / pause. Now each impact block on a risk also has these buttons individually. 
-
+ * **Bookmarks** - Now capture the table columns for blocks, risks, metrics, as well as users, groups, and documents. Bookmarks can now be accessed from a drop-up control on  the control bar (bottom right of the screen). 
 
 
 ## Version 4.01
