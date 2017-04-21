@@ -3,7 +3,7 @@
 Reverse chronological release history. 
 
 ## Version 4.0.2.3
-### April 06, 2017
+### April 21, 2017
 There have been a few small versions since the last update, so here's a list of some of the new features:
 * **Blocks Table** now contains columns for metrics. There's a "single metric" column which will either show the default metric for each block in the table, or show the current status of the selected cascading metric for each block in the table. The second column is "all metrics" which shows an embedded table of statuses for all the metrics attached to each block.
 * **Blocks table** also has a new "Indented Title" column that can be used to show relative hierarchical depth for each row. This was added to help mimic the behavior of the block timeline in the version 3. 
