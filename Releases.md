@@ -2,7 +2,7 @@
 
 Reverse chronological release history. 
 ## Version 4.0.2.4
-### April 27, 2017
+### April 28, 2017
 * **Block & Metric Locking** - In *Company Settings -> Capabilities* you can enable block locking and metric locking. The details of locked objects can only be changed by administrators. Block owners are still able to update progress, and metric owners are still able to add actuals.
 * **Block Owner can Manage** - In *Company Settings -> Capabilities* you can enabled this feature which allows block owners the same edit privileges  as the block manager. 
 
