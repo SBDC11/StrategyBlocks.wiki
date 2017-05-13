@@ -1,6 +1,14 @@
 # Release History
 
 Reverse chronological release history. 
+
+## Version 4.0.2.5
+### May 14, 2017
+* **Cascading Metrics** - Fixed a rollup bug where future values would be interpolated into the past on rollup to parent block. 
+* **Dashboard Widgets** - Added a new dashboard widget option for metrics to show just today's actual, and an optional title.
+* **Dashboard Widgets** - Metric line chart and sparkline widgets can now have their historic and future data truncated. Historic data can be restricted to previous months / quarters / years. Future data can be restricted to the end of month, quarter, or year. 
+* **Dashboard Widgets** - Custom labels could not handle special characters like ampersand or HTML codes. Now labels support writing HTML directly into the label for more flexibility with styles.     
+
 ## Version 4.0.2.4
 ### April 28, 2017
 * **Block & Metric Locking** - In *Company Settings -> Capabilities* you can enable block locking and metric locking. The details of locked objects can only be changed by administrators. Block owners are still able to update progress, and metric owners are still able to add actuals.
