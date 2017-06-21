@@ -22,7 +22,7 @@ $ sudo echo "sblocks ALL=(ALL) NOPASSWD:ALL" | sudo tee -a /etc/sudoers.d/sblock
 
 Same as above except changing permissions is
 
-```
+```sh
 # Change permissions of new .ssh folder
 $ sudo chown -R sblocks:users /home/sblocks/.ssh/
 ```
