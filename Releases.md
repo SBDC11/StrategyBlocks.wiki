@@ -1,6 +1,12 @@
 # Release History
 
 Reverse chronological release history. 
+## Version 4.1
+### August 25, 2017
+* **Custom fields** - Administrators can now create custom fields for blocks, risks, and metrics. These fields can be text, numeric, dates, or selection lists. You can add as many of these as you like. 
+* **User Bubble Chart** - On the custom dashboard, you can now choose the x-axis, y-axis, and bubble size for the user bubble chart from one of the block's numeric properties. This includes any numeric custom fields. 
+* **Milestone Reporting** - A new column was added to the blocks table to show the milestone steps status. Also, the custom dashboard block widget now supports a milestone view. 
+ 
 
 ## Version 4.0.2.5
 ### May 14, 2017
