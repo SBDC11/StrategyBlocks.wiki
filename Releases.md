@@ -1,6 +1,11 @@
 # Release History
 
 Reverse chronological release history. 
+
+## Version 4.2
+### September 15, 2017
+* **Calculated Cascading Metrics** - Now you can create calculations against cascading metrics. For example, if you have Revenue and Cost metrics which roll up the blocks tree. Now you can create a third metric called Profit which is simply (Revenue - Cost) which will be calculated at each level of the tree automatically.     
+
 ## Version 4.1
 ### August 25, 2017
 * **Custom fields** - Administrators can now create custom fields for blocks, risks, and metrics. These fields can be text, numeric, dates, or selection lists. You can add as many of these as you like. 
