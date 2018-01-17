@@ -2,6 +2,15 @@
 
 Reverse chronological release history. 
 
+## Version 4.2.4
+### January 18, 2018
+
+* **Linked Blocks** - Better display in network and table. Dropdown lists now sort linked blocks properly.
+* **IE Edge** - Better printing on MS IE Edge.
+* **Dashboard Widgets** - Easier to use and fixed some container issues. 
+* **Blocks Descendants** - Dashboard block widget now includes an option to show the status of descendant blocks. 
+ 
+
 ## Version 4.2
 ### September 15, 2017
 * **Calculated Cascading Metrics** - Now you can create calculations against cascading metrics. For example, if you have Revenue and Cost metrics which roll up the blocks tree. Now you can create a third metric called Profit which is simply (Revenue - Cost) which will be calculated at each level of the tree automatically.     
