@@ -2,6 +2,18 @@
 
 Reverse chronological release history. 
 
+## Version 4.2.5
+### February 14, 2018
+* **Gantt Chart** - Added a Gantt version of the blocks descendant chart on the custom dashboard. Also added other sorting options like start date, end date, and hierarchy. Fix bugs with linked blocks / sub-company blocks not showing up.
+
+* **Progress Bar Edit** - Editing the progress of a block in the blocks tree wasn't working correctly when the view was zoomed. This has been fixed and the bar-drag-icon has been simplified as well. 
+
+* **Find Blocks** - Blocks Tree / Network now has a new option pane on the right-hand options menu. You can now do a quick search to find blocks in the tree/network and selecting the result with focus the view on that block. 
+
+* **UTF8 Characters** - Custom dashboard labels were being corrupted if there were non-ascii characters in it. This was traced to an server library problem where it was being converted to ASCII before saving to the database. This problem has bee worked around.
+
+ 
+
 ## Version 4.2.4
 ### January 18, 2018
 
