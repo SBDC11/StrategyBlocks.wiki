@@ -1,6 +1,14 @@
 # Release History
 
 Reverse chronological release history. 
+## Version 4.2.6.6
+### September 5, 2018
+* **Custom Dashboards** - Major changes to the editing process on dashboards. Buttons are now at the top of the page, and layering has been significantly improved. Also adding in-app and external linking to most dashboard objects. Now you can link to any page in StrategyBlocks, and even link to specific dashboard pages. Some printing improvements as well. 
+* **Custom Dashboard Sharing** - We now support publish / sharing of custom dashboards. You can create a dashboard and share with publicly, or to a specific group of users. You can also reassign the ownership to a different user. 
+* ** Metric Sparkline** - The default metric sparkline is now a smaller version of the normal chart. The sparkline in the custom dashboard supports both normal chart and a variance chart. 
+* ** Tables ** - The *Quick Find* and sort-order is no longer reset after switching pages.
+* ** Search** - Searching for blocks now includes searching any attached custom fields.   
+
 
 ## Version 4.2.5
 ### February 14, 2018
